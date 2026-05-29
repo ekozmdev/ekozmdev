@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-2026: AWS勉強中
+2026: GCP勉強中
 
 <!--
 **ekozmdev/ekozmdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
